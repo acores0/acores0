@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Arancha
 
-<img align="right" height="400" width="400" alt="Developer" src="assets/img/Developer.png">
+<img align="right" height="400" width="400" alt="Developer" src="assets/img/Desarrollo_software.png">
 
 Soy Técnica Superior en Desarrollo de Aplicaciones Web (DAW) y Desarrollo de Aplicaciones Multiplataforma (DAM), con interés en el desarrollo de software, la programación web y la creación de aplicaciones que aporten soluciones a necesidades reales.
 
