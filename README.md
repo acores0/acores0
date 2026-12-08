@@ -12,7 +12,7 @@ Me considero una persona con ganas de seguir aprendiendo, ampliar mis conocimien
 
 
 
-<br><br><br>
+<br><br>
 
 ## 🛠️ Tecnologías y herramientas
 - **Lenguajes de programación:** JavaScript, Java, PHP, Python, Kotlin y SQL.
