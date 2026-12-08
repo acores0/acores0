@@ -2,14 +2,15 @@
 
 <img align="right" height="400" width="400" alt="Developer" src="assets/img/Developer.png">
 
+Soy Técnica Superior en Desarrollo de Aplicaciones Web (DAW) y Desarrollo de Aplicaciones Multiplataforma (DAM), con interés en el desarrollo de software, la programación web y la creación de aplicaciones que aporten soluciones a necesidades reales.
 
-Soy Técnica Superior en Desarrollo de Aplicaciones Web (DAW) y Multiplataforma (DAM).
+Durante mi formación he adquirido conocimientos y experiencia práctica en el desarrollo de aplicaciones web y móviles, trabajando con diferentes tecnologías y herramientas de programación.
 
-Me interesa el desarrollo de software, la programación web y la creación de aplicaciones que resuelvan necesidades reales.
+He desarrollado proyectos individuales como BaseInfoDB3, una aplicación web orientada a la gestión de información empresarial, y SintroReminder, una aplicación móvil Android destinada al seguimiento y control de la toma de medicación.
 
-Durante mi formación he desarrollado proyectos relacionados con la gestión empresarial mediante aplicaciones web y el desarrollo de aplicaciones móviles Android.
+Me considero una persona con ganas de seguir aprendiendo, ampliar mis conocimientos y afrontar nuevos retos profesionales en el ámbito del desarrollo de software.
 
-Actualmente busco mi primera oportunidad profesional en el sector tecnológico, donde pueda aportar mis conocimientos, seguir aprendiendo y crecer como desarrollador.
+
 
 <br><br><br>
 
@@ -30,14 +31,14 @@ Aplicación web de gestión destinada a facilitar la comunicación entre una emp
 
 Tecnologías: PHP · JavaScript · HTML · SASS
 
-[Ver proyecto en GitHub](https://github.com/acores0/Proyecto_DAW_24_25)
+[Ver proyecto en GitHub](https://github.com/acores0/BaseInfoDB3.git)
 
 ### SintroReminder
 Aplicación móvil Android desarrollada para ayudar a pacientes tratados con SINTROM y a sus familiares en el seguimiento y control de la toma de medicación.
 
 Tecnologías utilizadas: Kotlin · Android
 
-[Ver proyecto en GitHub](https://github.com/acores0/Proyecto_DAM_24_25)
+[Ver proyecto en GitHub](https://github.com/acores0/SintroReminder.git)
 
 
 ## 🎓 Formación
